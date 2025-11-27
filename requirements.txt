@@ -1,0 +1,14 @@
+# ICVSF Framework Dependencies
+# 工业控制系统漏洞安全框架依赖包
+
+# Core dependencies - 核心依赖
+pyfiglet>=0.8.post1           # ASCII艺术字
+
+# Siemens S7 Protocol - 西门子S7协议
+python-snap7>=1.3             # S7通信库
+
+# Network Protocol - 网络协议处理
+scapy>=2.5.0                  # 网络包处理（用于MITM攻击）
+
+# Utilities - 工具库
+colorama>=0.4.6               # 终端颜色输出（可选）
