@@ -9,6 +9,7 @@
 > - 🐛 如遇到 Bug 或有新功能需求，欢迎提交 Issue 反馈
 > - 💡 本项目持续维护中，更多模块将在合适时机逐步开放
 
+工控指纹识别项目移步至https://github.com/Fupo-series/ICS-Tools
 ---
 
 ## 🎯 框架简介
